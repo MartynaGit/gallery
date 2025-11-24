@@ -1,0 +1,25 @@
+@use '../config/index' as *;
+
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+	font-size: 62.5%;
+}
+
+body {
+	font-family: 'Big Shoulders', sans-serif;
+	color: $dark;
+	overflow-x: hidden;
+	min-height: 100vh;
+}
+
+img {
+	max-width: 100%;
+	display: block;
+}

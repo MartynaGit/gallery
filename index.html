@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Outfit:wght@100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__wrapper">
+            <div class="left"></div>
+            <div class="middle">
+                <picture>
+                    <!-- Mobile (do 768px) -->
+                    <source media="(max-width: 768px)" srcset="./images/mobile/image-hero@2x.jpg">
+
+                    <!-- Tablet (do 1024px) -->
+                    <source media="(max-width: 1024px)" srcset="./images/tablet/image-hero@2x.jpg">
+
+                    <!-- Desktop (powyżej 1024px) -->
+                    <source media="(min-width: 1025px)" srcset="./images/desktop/image-hero@2x.jpg">
+
+                    <!-- Fallback -->
+                    <img src="./images/desktop/image-hero@2x.jpg" alt="Hero image">
+                </picture>
+            </div>
+            <div class="header__text right">
+                <h1 class="header__heading">Modern <br>Art Gallery</h1>
+                <p class="header__description">
+                    The arts in the collection of the Modern Art Gallery all started from a spark of inspiration. Will
+                    these
+                    pieces inspire you? Visit us and find out.
+                </p>
+
+                <div class="header__btn">
+                    <a href="location.html" class="header__btn-link">Our location</a>
+                    <span class="arrow"><img src="./images/icon-arrow-right.svg" alt=""></span>
+                </div>
+
+            </div>
+        </div>
+
+    </header>
+
+
+    <main class="container">
+        <div class="gallery">
+            <div class="gallery__heading">
+                <div class="gallery__heading-img">
+                    <picture>
+                        <!-- Mobile (do 768px) -->
+                        <source media="(max-width: 768px)" srcset="./images/mobile/image-grid-1@2x.jpg">
+
+                        <!-- Tablet (do 1024px) -->
+                        <source media="(max-width: 1024px)" srcset="./images/tablet/image-grid-1@2x.jpg">
+
+                        <!-- Desktop (powyżej 1024px) -->
+                        <source media="(min-width: 1025px)" srcset="./images/desktop/image-grid-1@2x.jpg">
+
+                        <!-- Fallback -->
+                        <img src="./images/desktop/image-hero@2x.jpg" alt="Hero image">
+                    </picture>
+
+                </div>
+                <div class="gallery__heading-txt">
+                    <h2 class="gallery__heading-title">Your Day <br> at the Gallery</h2>
+                    <p class="gallery__heading-description">
+                        Wander through our distinct collections and find new insights about our artists. Dive into the
+                        details of their creative process.
+                    </p>
+
+                </div>
+
+            </div>
+            <div class="gallery__picture">
+                <div class="gallery__picture-grid2 grid2">
+                    <picture>
+                        <!-- Mobile (do 768px) -->
+                        <source media="(max-width: 768px)" srcset="./images/mobile/image-grid-2@2x.jpg">
+
+                        <!-- Tablet (do 1024px) -->
+                        <source media="(max-width: 1024px)" srcset="./images/tablet/image-grid-2@2x.jpg">
+
+                        <!-- Desktop (powyżej 1024px) -->
+                        <source media="(min-width: 1025px)" srcset="./images/desktop/image-grid-2@2x.jpg">
+
+                        <!-- Fallback -->
+                        <img src="./images/desktop/image-hero@2x.jpg" alt="Hero image">
+                    </picture>
+                </div>
+                <div class="gallery__picture-grid3 grid3">
+                    <picture>
+                        <!-- Mobile (do 768px) -->
+                        <source media="(max-width: 768px)" srcset="./images/mobile/image-grid-3@2x.jpg">
+
+                        <!-- Tablet (do 1024px) -->
+                        <source media="(max-width: 1024px)" srcset="./images/tablet/image-grid-3@2x.jpg">
+
+                        <!-- Desktop (powyżej 1024px) -->
+                        <source media="(min-width: 1025px)" srcset="./images/desktop/image-grid-3@2x.jpg">
+
+                        <!-- Fallback -->
+                        <img src="./images/desktop/image-hero@2x.jpg" alt="Hero image">
+                    </picture>
+                </div>
+                <div class="gallery__info grid4">
+                    <h2 class="gallery__info-title">COME & BE INSPIRED</h2>
+                    <p class="gallery__info-text">We’re excited to welcome you to our gallery and see how our
+                        collections
+                        influence you.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer ">
+
+        <div class="footer__wrapper">
+            <div class="footer__text">
+                <div class="footer__text-logo"><img src="./images/logo-light.svg" alt="logo Modern Art Gallery"></div>
+                <p class="footer__text-info">The Modern Art Gallery is free to all visitors and open seven days a week
+                    from
+                    8am to 9pm. Find us at 99 King Street, Newport, USA.</p>
+            </div>
+
+            <!-- socials box -->
+            <div class="footer__socials">
+                <a href="#"><img src="./images/icon-facebook.svg" alt="icon-facebook"></a>
+                <a href="#"><img src="./images/icon-instagram.svg" alt="icon-instagram"></a>
+                <a href="#"><img src="./images/icon-twitter.svg" alt="icon-twitter"></a>
+            </div>
+        </div>
+
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Outfit:wght@100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+
+    <header class="map">
+        <div class="btn-wrapper">
+            <div class="map__btn">
+                <span class="arrow arrow-location"><img src="./images/icon-arrow-left.svg" alt=""></span>
+                <a href="index.html" class="map__btn-link">Back to home</a>
+            </div>
+        </div>
+
+
+        <div class="map__images">
+            <picture>
+                <!-- Mobile (do 768px) -->
+                <source media="(max-width: 768px)" srcset="./images/mobile/image-map@2x.png">
+
+                <!-- Tablet (do 1024px) -->
+                <source media="(max-width: 1024px)" srcset="./images/tablet/image-map@2x.png">
+
+                <!-- Desktop (powyżej 1024px) -->
+                <source media="(min-width: 1025px)" srcset="./images/desktop/image-map@2x.png">
+
+                <!-- Fallback -->
+                <img src="./images/desktop/image-hero@2x.jpg" alt="Hero image">
+            </picture>
+        </div>
+    </header>
+
+
+
+    <main class="location-wrapper">
+        <section class="our-location">
+            <div class="our-location__box">
+                <h2 class="our-location__title">OUR LOCATION</h2>
+                <div class="adress">
+                    <h3 class="adress__street">99 King Street </h3>
+                    <p class="adress__info">
+                        Newport <br>
+                        RI 02840 <br>
+                        United States of America</p>
+                    <p class="adress__description">
+                        Our newly opened gallery is located near the Edward King House on 99 King Street, the Modern Art
+                        Gallery
+                        is free to all visitors and open seven days a week from 8am to 9pm.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer footer-location">
+
+        <div class="footer__wrapper">
+            <div class="footer__text">
+                <div class="footer__text-logo"><img src="./images/logo-dark.svg" alt="logo Modern Art Gallery"></div>
+                <p class="footer__text-info footer__text-info--location ">The Modern Art Gallery is free to all visitors
+                    and open seven days a week
+                    from
+                    8am to 9pm. Find us at 99 King Street, Newport, USA.</p>
+            </div>
+
+            <!-- socials box -->
+            <div class="footer__socials footer-icon-location">
+                <a href="#"><img class="social-icon" src="./images/icon-facebook-dark.svg" alt="icon-facebook"></a>
+                <a href="#"><img class="social-icon" src="./images/icon-instagram-dark.svg" alt="icon-instagram"></a>
+                <a href="#"><img class="social-icon" src="./images/icon-twitter-dark.svg" alt="icon-twitter"></a>
+            </div>
+        </div>
+
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,71 @@
+@use '../config/index' as *;
+
+.footer {
+	font-family: $ffAccent;
+	padding: 4.8rem 4rem;
+	background-color: $dark;
+	color: $white;
+
+	&__wrapper {
+		display: flex;
+		flex-direction: column;
+		max-width: 1100px;
+		margin: 0 auto;
+	}
+
+	&__text {
+		&-info {
+			@include paragraph;
+			margin: 3.2rem 0;
+			max-width: 30rem;
+
+			&--location {
+				font-weight: 400;
+			}
+		}
+	}
+
+	&__socials {
+		display: flex;
+		align-items: center;
+		gap: 2.4rem;
+	}
+}
+
+.footer-location {
+	background-color: $gold;
+	color: $dark;
+	padding: 4.8rem 1.6rem;
+}
+
+@media (min-width: 768px) {
+	.footer {
+		&__wrapper {
+			flex-direction: row;
+			justify-content: space-between;
+			align-items: flex-start;
+		}
+
+		&__text {
+			display: flex;
+			flex-direction: row;
+			gap: 6.4rem;
+		}
+
+		&__text-info {
+			margin: 0;
+		}
+	}
+}
+
+@media (min-width: 1024px) {
+	.footer {
+		&__text {
+			flex: 1;
+			gap: 12rem;
+		}
+		&__text-info {
+			max-width: 500px;
+		}
+	}
+}

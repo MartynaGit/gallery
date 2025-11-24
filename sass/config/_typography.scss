@@ -1,0 +1,10 @@
+$ffBasic: 'Big Shoulders', sans-serif ;
+$ffAccent: 'Outfit', sans-serif ;
+
+@mixin paragraph{
+    font-family: $ffAccent;
+    font-size: 1.8rem;
+    font-weight: 200;
+    line-height: 140%;
+
+}

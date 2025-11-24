@@ -1,0 +1,195 @@
+@use '../config/index' as *;
+
+.header {
+	&__wrapper {
+		display: grid;
+		grid-template-columns: 1fr;
+	}
+	&__text {
+		padding: 0 2rem;
+	}
+	&__heading {
+		font-size: 6rem;
+		line-height: 90%;
+		text-transform: uppercase;
+		font-weight: 900;
+		margin-top: 3.2rem;
+	}
+
+	&__description {
+		@include paragraph;
+		margin: 3.2rem 0;
+		color: $darkGrey;
+	}
+
+	&__btn {
+		display: flex;
+		flex-direction: row;
+		cursor: pointer;
+
+		&:hover .header__btn-link {
+			background-color: $gold;
+			color: $white;
+		}
+
+		&-link {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			min-width: 200px;
+			height: 72px;
+			padding: 2.4rem 3.2rem;
+			background-color: $dark;
+			font-size: 2rem;
+			letter-spacing: 3.64px;
+			font-weight: 600;
+			color: $white;
+			text-transform: uppercase;
+			text-decoration: none;
+			transition: all 0.4s linear;
+		}
+
+		& .arrow {
+			display: flex;
+			align-items: center;
+			padding: 2.4rem;
+			background-color: $gold;
+			transition: all 0.4s linear;
+		}
+
+		&:hover .arrow {
+			background-color: $dark;
+		}
+	}
+	.left {
+		display: none;
+	}
+}
+
+// podstrona location
+.btn-wrapper {
+	max-width: 1100px;
+	margin: 0 auto;
+	position: relative;
+}
+
+.map {
+
+	&__btn {
+		position: absolute;
+		top: 2rem;
+		left: 2rem;
+		display: flex;
+		&-link {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			min-width: 200px;
+			height: 72px;
+			padding: 2.4rem 3.2rem;
+			background-color: $dark;
+			font-size: 2rem;
+			letter-spacing: 3.64px;
+			font-weight: 600;
+			color: $white;
+			text-transform: uppercase;
+			text-decoration: none;
+			transition: all 0.4s linear;
+		}
+		&:hover .map__btn-link {
+			background-color: $gold;
+			color: $white;
+		}
+		&:hover .arrow-location {
+			background-color: $dark;
+		}
+	}
+
+	& .arrow-location {
+		display: flex;
+		align-items: center;
+		padding: 2.4rem;
+		background-color: $gold;
+		transition: all 0.4s linear;
+	}
+}
+
+@media (min-width: 768px) {
+	.header {
+		&__wrapper {
+			grid-template-columns: 440px 1fr;
+			align-items: center;
+		}
+
+		&__text {
+			margin-left: -6.8rem;
+			padding-right: 4rem;
+		}
+
+		&__heading {
+			margin-top: 0;
+			font-size: 7rem;
+		}
+
+		&__description {
+			margin: 4.8rem 0;
+			max-width: 500px;
+		}
+	}
+}
+
+@media (min-width: 1024px) {
+	.header {
+		background: linear-gradient(to right, $dark 50%, #4e050500 50%);
+		padding: 0 2rem;
+
+		&__wrapper {
+			position: relative;
+			grid-template-columns: 25% 50% 25%;
+			grid-template-areas: 'left middle right';
+			max-width: 1100px;
+			height: 100%;
+			margin: 0 auto;
+		}
+
+		&__text {
+			padding-right: 0;
+		}
+
+		&__heading {
+			position: absolute;
+
+			left: -1rem;
+			top: 16rem;
+			font-size: 9.6rem;
+			color: $white;
+			mix-blend-mode: difference;
+		}
+
+		&__description {
+			font-size: 2.2rem;
+		}
+
+		.left {
+			display: block;
+		}
+	}
+}
+
+.left {
+	grid-area: left;
+}
+.main {
+	grid-area: middle;
+}
+.side {
+	grid-area: right;
+}
+
+@media (min-width: 1200px) {
+	.header {
+		&__heading {
+			top: 14rem;
+		}
+	}
+}
